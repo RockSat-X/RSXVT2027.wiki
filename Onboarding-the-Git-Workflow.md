@@ -31,10 +31,10 @@ This will not be a comprehensive article, but it'll give you the basic gist of h
 > All commits you make are local to your machine until you push them.
 >
 > - _**Push**_: Upload all your local commits to GitHub.
-> This makes the RSXVT2026 repository on GitHub be up-to-date with your local copy of the RSXVT2026 repository.
+> This makes the RSXVT2027 repository on GitHub be up-to-date with your local copy of the RSXVT2027 repository.
 >
 > - _**Pull**_: Download all the new commits from GitHub.
-> This makes your local copy of the RSXVT2026 repository be up-to-date with the RSXVT2026 repository hosted on GitHub.
+> This makes your local copy of the RSXVT2027 repository be up-to-date with the RSXVT2027 repository hosted on GitHub.
 >
 > We'll go over these terms more later on.
 
@@ -157,7 +157,7 @@ Select your privacy preferences if you like that kind of stuff.
 
 
 
-Next, we clone the RSXVT2026 repository using the URL `https://github.com/RockSat-X/RSXVT2026.git`.
+Next, we clone the RSXVT2027 repository using the URL `https://github.com/RockSat-X/RSXVT2027.git`.
 "Cloning" is Git-jargon for downloading an online repository to get a local copy onto your computer to work with.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/7236fa56-aee5-4918-9c4f-1799ddb9b9d8" width="700px"></kbd></p>&nbsp;
@@ -177,7 +177,7 @@ Install the repository to your desired location.
 
 > [!IMPORTANT]
 > If you don't set the location,
-> remember that the default path (on Windows) that SmartGit will download the Git repository to is `C:\Users\<YOUR_NAME>\Git-projects\RSXVT2026`!
+> remember that the default path (on Windows) that SmartGit will download the Git repository to is `C:\Users\<YOUR_NAME>\Git-projects\RSXVT2027`!
 
 
 
@@ -264,7 +264,7 @@ Now let's summarize what we've done in the commit message box and press "commit"
 
 A "commit" is Git-jargon for a checkpoint;
 you'd make a commit anytime you feel like you have reached a checkpoint in your work so far.
-In fact, you can see the entire history of commits on this RSXVT2026 repository in that upper-middle panel.
+In fact, you can see the entire history of commits on this RSXVT2027 repository in that upper-middle panel.
 It'll show who made the changes, where the changes are, when they did it, and why.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/1047013e-52e5-4dd6-a61f-302c19551a0a" width="700px"></kbd></p>&nbsp;
@@ -285,12 +285,12 @@ we need to "push" your commits.
 > [!CAUTION]
 > If you get the error message that look something like this:
 > ```
-> remote: Permission to RockSat-X/RSXVT2026.git denied to {YOUR_NAME}.
-> fatal: unable to access 'https://github.com/RockSat-X/RSXVT2026.git/': The requested URL returned error: 403
+> remote: Permission to RockSat-X/RSXVT2027.git denied to {YOUR_NAME}.
+> fatal: unable to access 'https://github.com/RockSat-X/RSXVT2027.git/': The requested URL returned error: 403
 > SmartGit failed to access the GitHub repository with auto-generated credentials.
 > Please check your GitHub Hosting Provider configuration in the Preferences and re-generate the token, if necessary. 
 > ```
-> This means you are not a collaborator of the RSXVT2026 repository yet.
+> This means you are not a collaborator of the RSXVT2027 repository yet.
 > Contact your local team lead to have you invited
 > and make sure to go into your GitHub account's email to accept the invitation.
 
@@ -364,7 +364,7 @@ We can now go ahead and push our commits to GitHub.
 
 
 Might not look like much happened,
-but the commit tree also reflects that the RSXVT2026 repository on GitHub (which goes by the nomenclature of `origin`)
+but the commit tree also reflects that the RSXVT2027 repository on GitHub (which goes by the nomenclature of `origin`)
 is now up-to-date (denoted by the equal sign) with our local branch.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/e46de448-2279-48a4-bb12-332bbbba63af" width="700px"></kbd></p>&nbsp;
@@ -390,7 +390,7 @@ it is there.
 
 
 To merge your branch to `main`,
-go ahead and create a [pull request](https://github.com/RockSat-X/RSXVT2026/pulls).
+go ahead and create a [pull request](https://github.com/RockSat-X/RSXVT2027/pulls).
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/056a86fb-d044-4d8e-8a0f-e392933ff3ba" width="700px"></kbd></p>&nbsp;
 
@@ -437,7 +437,7 @@ you can go back to the `people` folder on GitHub and see that it is now both on 
 
 
 Because of this,
-your local copy of the RSXVT2026 repository can be updated.
+your local copy of the RSXVT2027 repository can be updated.
 This is done by going back to SmartGit and performing a "pull".
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/f9ddaf73-f433-4d68-b963-9c7ed097ea30" width="700px"></kbd></p>&nbsp;
@@ -490,7 +490,7 @@ instead of having to create an entirely new commit.
 **_But this only works if the commits haven't been pushed online to GitHub yet!_**
 
 Changing the commit history when the commits have already been pushed to GitHub
-risks breaking other people's local clone of the RSXVT2026 repository.
+risks breaking other people's local clone of the RSXVT2027 repository.
 
 Thus, push your commits when you're confident that they don't need to be amended.
 
@@ -594,4 +594,4 @@ Now for some important considerations.
 > To see (and avoid) mistakes that a lot of beginners new to Git make, check out [this pull-request thread](https://github.com/RockSat-X/RSXVT2026/pull/66).
 
 If you're on the electrical team,
-please now go onto ["Onboarding the Development Environment"](https://github.com/RockSat-X/RSXVT2026/wiki/Onboarding-the-Development-Environment).
+please now go onto ["Onboarding the Development Environment"](https://github.com/RockSat-X/RSXVT2027/wiki/Onboarding-the-Development-Environment).
