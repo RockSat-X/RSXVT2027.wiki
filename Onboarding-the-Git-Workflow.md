@@ -54,7 +54,12 @@ we can instead use one of the many [GUI clients](https://git-scm.com/downloads/g
 
 
 
-
+> [!IMPORTANT]
+> Consider using GitHub desktop if on windows or mac b/c of the easy setup
+>
+> To setup GitHub desktop use the [official docs](https://docs.github.com/en/desktop/overview/getting-started-with-github-desktop) or watch this [video](https://www.youtube.com/watch?v=AYJQi6TyPyU) 
+>
+> During setup it up and be sure to **add the RSX2027 repo**
 
 
 The best of these options is [SmartGit](https://www.smartgit.dev/download/) because it's cross-platform and, more importantly, it's free! (be sure to use a educational licenses)
