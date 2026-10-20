@@ -404,7 +404,7 @@ go ahead and create a [pull request](https://github.com/RockSat-X/RSXVT2027/pull
 
 You can give your pull request a title and description,
 but the most important thing you need to configure are the reviewers to look over your work;
-typically, this would be your team leads or chief engineers.
+typically, this would be your team leads or subteam leads.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/de1ad8ff-0efd-4a47-9e5b-97da5ded2854" width="700px"></kbd></p>&nbsp;
 
@@ -429,7 +429,7 @@ a thread will be created where anyone can add comments to the discussion and you
 >
 > <p align="center"><kbd><img src="https://github.com/user-attachments/assets/3aaff6bb-8faa-4ebd-91ee-bbd6f357e04b" width="700px"></kbd></p>&nbsp;
 >
-> For this tutorial, add me (Phuc Doan) as a reviewer and I'll quickly swing by and approve your PR myself.
+> For this tutorial, add me (Jhamar Williams) as a reviewer and I'll quickly swing by and approve your PR myself.
 
 
 
