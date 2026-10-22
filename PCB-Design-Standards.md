@@ -108,7 +108,7 @@
 | Battery inputs | AMASS XT30, two-pin; exact variant TBD | Power/motor board only |
 | Board-to-board signals and other power | JST PAD, 10-position or 20-position | As required |
 | USB-C | Receptacle part number TBD | All boards with MCUs |
-| SWD debug | 2.54 mm pitch male header; layout TBD | MCU boards |
+| SWD debug | 2 mm pitch male header; layout TBD | MCU boards |
 
 - Motors and batteries connect directly to the power/motor board.
 - Other boards receive power through JST PAD connectors.
@@ -154,7 +154,7 @@
 
 ## 15.6 SWD Debug Header
 
-- Type: 2.54 mm pitch male header.
+- Type: 2 mm pitch male header.
 - Header layout / part number: TBD.
 
 | Pin | Signal |
