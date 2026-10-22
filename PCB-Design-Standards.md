@@ -31,7 +31,7 @@
 # 6. Debug Access
 
 - MCU boards must expose **SWDIO, SWCLK, NRST, GND, and target VDD reference**.
-- Use a **2.54 mm pitch male header** with a consistent layout and pinout across MCU boards.
+- Use a **2 mm pitch male header** with a consistent layout and pinout across MCU boards.
 - Header layout and pinout: TBD.
 - Use an external ST-Link for SWD programming and debugging.
 - USB flashing and USB-to-UART converters do not replace SWD debugging.
