@@ -19,7 +19,6 @@
 # 4. Standard Microcontroller
 
 - All PCBs requiring an MCU must use the **STM32H523VCT6**.
-- Boards without an MCU are exempt.
 
 # 5. USB-C
 
