@@ -99,65 +99,17 @@
 
 # 15. Connector Standards
 
-## 15.1 Connector Selections
-
 | Function | Standard | Applicable Boards |
 | --- | --- | --- |
 | BLDC motor phases | AMASS AT30, three-pin; exact variant TBD | Power/motor board only |
 | Battery inputs | AMASS XT30, two-pin; exact variant TBD | Power/motor board only |
 | USB-C | Receptacle part number TBD | All boards with MCUs |
 | SWD debug | 2 mm pitch male header; layout TH | All boards with MCUs |
+| Board 2 Board | 2 mm pitch ; layout TH | All boards that transfer data |
+
 
 - Connector and wire ratings must meet the required voltage and current.
 - Document each connector’s pinout, mating part, and cable wiring.
-
-## 15.2 JST PAD Board-to-Board Connectors
-
-- Use **JST PAD, 2.0 mm pitch, dual-row locking connectors**.
-- Approved sizes are **10-position (2 × 5)** and **20-position (2 × 10)**.
-- Use right-angle PCB headers with matching cable housings.
-- Cable housings require separately purchased crimp contacts.
-- Crimp-contact part number: TBD.
-- Wire gauge: TBD.
-- Define pinouts individually for each connection.
-
-| Positions | Right-Angle PCB Header | Mating Cable Housing |
-| --- | --- | --- |
-| 10 (2 × 5) | [S10B-PADSS-1](https://www.digikey.com/en/products/detail/jst-sales-america-inc/S10B-PADSS-1/1634773) | [PADP-10V-1-S](https://www.digikey.com/en/products/detail/jst-sales-america-inc/PADP-10V-1-S/1300221) |
-| 20 (2 × 10) | [S20B-PADSS-1](https://www.digikey.com/en/products/detail/jst-sales-america-inc/S20B-PADSS-1/1634779) | [PADP-20V-1-S](https://www.digikey.com/en/products/detail/jst-sales-america-inc/PADP-20V-1-S/1300225) |
-
-## 15.3 Motor Connectors
-
-- Connector series: AMASS MT30.
-- Exact variant / mating part: TBD.
-- Phase order / pinout: TBD.
-- Required phase-current rating: TBD.
-
-## 15.4 Battery Connectors
-
-- Connector series: AMASS XT30.
-- Exact variant / mating part: TBD.
-- Polarity: TBD.
-- Required voltage and current rating: TBD.
-
-## 15.5 USB-C
-
-- Receptacle part number: TBD.
-- Supported USB functions: TBD.
-- USB power arrangement: TBD.
-
-## 15.6 SWD Debug Header
-
-- Type: 2 mm pitch male header.
-- Header layout / part number: TBD.
-
-| Pin | Signal |
-| --- | --- |
-| TBD | Target VDD reference |
-| TBD | SWDIO |
-| TBD | GND |
-| TBD | SWCLK |
-| TBD | NRST |
 
 # 16. Interface Documentation
 
