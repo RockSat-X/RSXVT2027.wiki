@@ -82,8 +82,7 @@
 - Document each board’s input voltage and typical/maximum current draw.
 
 | Supply Input | Voltage Range | Typical Current | Maximum Current |
-| --- | --- | --- | --- |
-| TBD | TBD | TBD | TBD |
+
 
 # 13. Testability
 
@@ -104,18 +103,13 @@
 
 | Function | Standard | Applicable Boards |
 | --- | --- | --- |
-| BLDC motor phases | AMASS MT30, three-pin; exact variant TBD | Power/motor board only |
+| BLDC motor phases | AMASS AT30, three-pin; exact variant TBD | Power/motor board only |
 | Battery inputs | AMASS XT30, two-pin; exact variant TBD | Power/motor board only |
-| Board-to-board signals and other power | JST PAD, 10-position or 20-position | As required |
 | USB-C | Receptacle part number TBD | All boards with MCUs |
-| SWD debug | 2 mm pitch male header; layout TBD | MCU boards |
+| SWD debug | 2 mm pitch male header; layout TH | All boards with MCUs |
 
-- Motors and batteries connect directly to the power/motor board.
-- Other boards receive power through JST PAD connectors.
 - Connector and wire ratings must meet the required voltage and current.
 - Document each connector’s pinout, mating part, and cable wiring.
-- No universal pinout is required for the 10-position or 20-position JST PAD connectors.
-- Motor phase order and battery connector polarity must be consistent.
 
 ## 15.2 JST PAD Board-to-Board Connectors
 
